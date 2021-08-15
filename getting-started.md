@@ -15,7 +15,6 @@ class Example(App):
 ```
 
 4. Within this method, set the _screen_width_ and _screen_height_ attributes
-NOTE: Due to an error in the program, the resolution of the screen is locked to 400, 600 but this will be fixed soon
 
 5. For a basic single layout interface, create a layout by first importing the layout type and then within the _build_ method, create an object using the layout class as a variable
 NOTE: The only available layout at this time is the _BoxLayout_
